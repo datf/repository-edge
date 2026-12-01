@@ -100,10 +100,10 @@ based on the following:
 [app-doc-dante]: https://github.com/datf/app-dante/blob/a866d9d/README.md
 [dante-issue]: https://github.com/datf/app-dante/issues
 [dante-version-shield]: https://img.shields.io/badge/version-a866d9d-blue.svg
-[app-dante-to-wireguard]: https://github.com/datf/app-dante-to-wireguard/tree/c7bdc10
-[app-doc-dante-to-wireguard]: https://github.com/datf/app-dante-to-wireguard/blob/c7bdc10/README.md
+[app-dante-to-wireguard]: https://github.com/datf/app-dante-to-wireguard/tree/ad55034
+[app-doc-dante-to-wireguard]: https://github.com/datf/app-dante-to-wireguard/blob/ad55034/README.md
 [dante-to-wireguard-issue]: https://github.com/datf/app-dante-to-wireguard/issues
-[dante-to-wireguard-version-shield]: https://img.shields.io/badge/version-c7bdc10-blue.svg
+[dante-to-wireguard-version-shield]: https://img.shields.io/badge/version-ad55034-blue.svg
 [app-plex]: https://github.com/datf/app-plex/tree/f5e522c
 [app-doc-plex]: https://github.com/datf/app-plex/blob/f5e522c/README.md
 [plex-issue]: https://github.com/datf/app-plex/issues
