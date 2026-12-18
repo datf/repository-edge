@@ -1,5 +1,5 @@
 name: Dante to Wireguard
-version: ad55034
+version: be939a4
 slug: dante-to-wireguard
 description: SOCKS proxy server with VPN exit
 url: https://github.com/datf/app-dante-to-wireguard
