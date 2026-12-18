@@ -1,5 +1,5 @@
 name: Dante
-version: a866d9d
+version: 25ea489
 slug: dante
 description: SOCKS proxy server
 url: https://github.com/datf/app-dante
