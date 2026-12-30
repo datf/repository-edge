@@ -1,4 +1,6 @@
 # Changelog since v1.4.6
+- moved release drafter config to the right location 
+- Add release drafter configuration file 
 - Merge pull request #38 from datf/renovate/hassio-addons-workflows-5.x
 
 ⬆️ Update hassio-addons/workflows action to v5.0.1 

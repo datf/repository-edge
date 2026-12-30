@@ -88,10 +88,10 @@ based on the following:
 - ``MINOR``: Backwards-compatible new features and enhancements.
 - ``PATCH``: Backwards-compatible bugfixes and package updates.
 
-[app-caddy-custom]: https://github.com/datf/hassio-caddy-custom/tree/5cee298
-[app-doc-caddy-custom]: https://github.com/datf/hassio-caddy-custom/blob/5cee298/README.md
+[app-caddy-custom]: https://github.com/datf/hassio-caddy-custom/tree/2e355d2
+[app-doc-caddy-custom]: https://github.com/datf/hassio-caddy-custom/blob/2e355d2/README.md
 [caddy-custom-issue]: https://github.com/datf/hassio-caddy-custom/issues
-[caddy-custom-version-shield]: https://img.shields.io/badge/version-5cee298-blue.svg
+[caddy-custom-version-shield]: https://img.shields.io/badge/version-2e355d2-blue.svg
 [app-crowdsec]: https://github.com/datf/app-crowdsec/tree/d23f885
 [app-doc-crowdsec]: https://github.com/datf/app-crowdsec/blob/d23f885/README.md
 [crowdsec-issue]: https://github.com/datf/app-crowdsec/issues
