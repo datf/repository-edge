@@ -1,7 +1,6 @@
-# Changelog since v0.1.4
-- Merge pull request #5 from datf/renovate/crowdsec
+# Changelog since v0.1.5
+- Merge pull request #6 from datf/renovate/hassio-addons-workflows-5.x
 
-⬆️ Update crowdsecurity/crowdsec to v1.8.3 
-- fix shellcheck warnings 
-- ⬆️ Update crowdsecurity/crowdsec to v1.8.3 
-- fix renovate config for crowdsec version 
+⬆️ Update hassio-addons/workflows action to v5.0.1 
+- Add release drafter configuration file 
+- ⬆️ Update hassio-addons/workflows action to v5.0.1 
