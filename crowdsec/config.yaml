@@ -1,5 +1,5 @@
 name: Crowdsec
-version: ed99478
+version: 270b63b
 slug: crowdsec
 description: CrowdSec - the open-source and participative IPS
 url: https://github.com/datf/app-crowdsec
