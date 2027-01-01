@@ -92,10 +92,10 @@ based on the following:
 [app-doc-caddy-custom]: https://github.com/datf/hassio-caddy-custom/blob/2e355d2/README.md
 [caddy-custom-issue]: https://github.com/datf/hassio-caddy-custom/issues
 [caddy-custom-version-shield]: https://img.shields.io/badge/version-2e355d2-blue.svg
-[app-crowdsec]: https://github.com/datf/app-crowdsec/tree/270b63b
-[app-doc-crowdsec]: https://github.com/datf/app-crowdsec/blob/270b63b/README.md
+[app-crowdsec]: https://github.com/datf/app-crowdsec/tree/24ccf58
+[app-doc-crowdsec]: https://github.com/datf/app-crowdsec/blob/24ccf58/README.md
 [crowdsec-issue]: https://github.com/datf/app-crowdsec/issues
-[crowdsec-version-shield]: https://img.shields.io/badge/version-270b63b-blue.svg
+[crowdsec-version-shield]: https://img.shields.io/badge/version-24ccf58-blue.svg
 [app-dante]: https://github.com/datf/app-dante/tree/37a4abb
 [app-doc-dante]: https://github.com/datf/app-dante/blob/37a4abb/README.md
 [dante-issue]: https://github.com/datf/app-dante/issues
