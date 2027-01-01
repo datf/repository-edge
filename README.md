@@ -96,10 +96,10 @@ based on the following:
 [app-doc-crowdsec]: https://github.com/datf/app-crowdsec/blob/24ccf58/README.md
 [crowdsec-issue]: https://github.com/datf/app-crowdsec/issues
 [crowdsec-version-shield]: https://img.shields.io/badge/version-24ccf58-blue.svg
-[app-dante]: https://github.com/datf/app-dante/tree/37a4abb
-[app-doc-dante]: https://github.com/datf/app-dante/blob/37a4abb/README.md
+[app-dante]: https://github.com/datf/app-dante/tree/0ad45b5
+[app-doc-dante]: https://github.com/datf/app-dante/blob/0ad45b5/README.md
 [dante-issue]: https://github.com/datf/app-dante/issues
-[dante-version-shield]: https://img.shields.io/badge/version-37a4abb-blue.svg
+[dante-version-shield]: https://img.shields.io/badge/version-0ad45b5-blue.svg
 [app-dante-to-wireguard]: https://github.com/datf/app-dante-to-wireguard/tree/caf2c4c
 [app-doc-dante-to-wireguard]: https://github.com/datf/app-dante-to-wireguard/blob/caf2c4c/README.md
 [dante-to-wireguard-issue]: https://github.com/datf/app-dante-to-wireguard/issues
